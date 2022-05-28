@@ -6,25 +6,9 @@ There is a wide tasks to be performed with the action directive and each of them
 
 | Parameter name | Restricction | Description |
 | - | - | - |
-| **type** | Mandatory | Describes the action to perform. See the action types accepted. |
+| **type** | Mandatory | Describes the action to perform. See the action types accepted in [[Action types|]]. |
 | **data** | Optional | Value to send by the action directive. |
 | **configuration** | Optional | Settings to configure for the action directive type to perform the action. |
-
-
-# Action groups
-
-All actions tasks are classified by three main groups:
-
-* Validators. 
-* Requests
-* Database. To save data in differents 
-
-
-# Action types accepted (in process)
-
-
-
-
 
 
 
